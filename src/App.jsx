@@ -5,9 +5,13 @@ function App() {
   return (
     <>
       {
-      languages.map(language => {
-        return <Card key={language.id} btn_title={language.title} description={language.description}/>
-      })
+        languages.map(language => {
+          return <Card
+            key={language.id}
+            btn_title={language.title}
+            description={language.description}
+          />
+        })
       }
     </>
   );
